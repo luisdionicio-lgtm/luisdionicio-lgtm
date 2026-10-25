@@ -42,10 +42,10 @@ Desarrollo aplicaciones **web y móviles modernas**, integrando frontend, backen
 | 🛠️ **[FerreMax](https://github.com/luisdionicio-lgtm/E-commerce-Ferreteria)** | E-commerce de ferretería con catálogo, carrito, pedidos sujetos a confirmación y panel de gestión de inventario por lotes y vencimientos. | `React` `TypeScript` `Express` `MySQL` `Prisma` |
 | 🍽️ **[MesaLista](https://github.com/luisdionicio-lgtm/MesaLista___Sistema_de_pedidos_para_restaurantes)** | Piloto de pedidos para restaurantes: app Android para meseros y panel web para administrar la carta, comandas y estados de preparación. | `React Native` `Expo` `React` `TypeScript` `Node.js` |
 | 🤖 **[Aforo IoT](https://github.com/luisdionicio-lgtm/FORO-IOT)** | Prototipo de control de aforo con Arduino UNO y dashboard web en tiempo real mediante USB y Web Serial: contador, acceso e historial. | `Arduino` `Web Serial` `JavaScript` `HTML/CSS` `Node.js` |
-| 📱 **CeluMarket** | Plataforma web para gestión y comercialización de celulares, productos, precios y stock. | `React` `TypeScript` `Node.js` `MySQL` |
-| 🍳 **CookPlan** | Aplicación móvil para descubrir recetas, guardar información y organizar planes de comida. | `Kotlin` `Android` `Room` `Firebase` |
-| 🌐 **Portafolio CRUD** | Portafolio Fullstack con gestión CRUD y conexión a base de datos. | `PHP` `MySQL` `JavaScript` |
-| 🩺 **MediGuard AI Mobile** | Aplicación móvil orientada al área de salud con funcionalidades apoyadas por inteligencia artificial. | `Flutter` `Dart` `API` `AI` |
+| 📱 **[CeluMarket](https://github.com/luisdionicio-lgtm/CELUMARKET)** | Plataforma web para gestión y comercialización de celulares, productos, precios y stock. | `React` `TypeScript` `Node.js` `MySQL` |
+| 🍳 **[CookPlan](https://github.com/luisdionicio-lgtm/CookPlan)** | Aplicación móvil para descubrir recetas, guardar información y organizar planes de comida. | `Kotlin` `Android` `Room` `Firebase` |
+| 🌐 **[Portafolio CRUD](https://github.com/luisdionicio-lgtm/WEB_CRUD-LAB02)** | Portafolio Fullstack con gestión CRUD y conexión a base de datos. | `PHP` `MySQL` `JavaScript` |
+| 🩺 **[MediGuard AI Mobile](https://github.com/luisdionicio-lgtm/Movil_PrimerosAuxilios_medicguard)** | Aplicación móvil orientada al área de salud con funcionalidades apoyadas por inteligencia artificial. | `Flutter` `Dart` `API` `AI` |
 
 ---
 
