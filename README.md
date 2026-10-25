@@ -15,22 +15,98 @@ Desarrollo aplicaciones **web y móviles modernas**, integrando frontend, backen
 
 ## ⚡ Tech Stack
 
-![Tech Stack](https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,java,spring,php,python,django,kotlin,androidstudio,flutter,dart,mysql,postgres,mongodb,docker,git,github,figma&perline=11)
+Tecnologías que utilizo en mis proyectos web, móviles y prácticas de software.
 
-**Frontend**  
-`HTML5` · `CSS3` · `JavaScript` · `TypeScript` · `React`
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Backend**  
-`Java` · `Spring Boot` · `Node.js` · `PHP` · `Python` · `Django`
+### 🌐 Frontend
+Interfaces web y experiencia de usuario
 
-**Mobile**  
-`Kotlin` · `Android Studio` · `Flutter` · `Dart`
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite&theme=dark&perline=4" alt="Frontend" />
 
-**Databases**  
-`MySQL` · `PostgreSQL` · `MongoDB`
+HTML5 · CSS3 · JavaScript · TypeScript · React · Next.js · Vite
 
-**Tools & Design**  
-`Git` · `GitHub` · `Docker` · `Firebase` · `REST APIs` · `Figma`
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ Backend
+Servicios, lógica de negocio y APIs REST
+
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,php,python,django,flask&theme=dark&perline=4" alt="Backend" />
+
+Java · Spring Boot · Node.js · Express · PHP · Python · Django / DRF · Flask
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📱 Mobile
+Aplicaciones para Android, iOS y multiplataforma
+
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,dart,swift,react&theme=dark&perline=4" alt="Mobile" />
+
+Kotlin · Jetpack Compose · Android Studio · Flutter · Dart · Swift / UIKit · Xcode · React Native / Expo
+
+</td>
+<td width="50%" valign="top">
+
+### 🗄️ Databases & Persistence
+Datos relacionales, NoSQL y almacenamiento local
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,firebase,prisma&theme=dark&perline=4" alt=" Databases & Persistence" />
+
+MySQL · PostgreSQL · MongoDB · SQLite · Firebase Auth / Firestore · Room · Prisma
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ Cloud & DevOps
+Despliegue, contenedores y entornos de trabajo
+
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,ubuntu,jenkins,vercel&theme=dark&perline=4" alt="Cloud & DevOps" />
+
+AWS EC2 / S3 · Docker / Compose · Linux / Ubuntu · Jenkins · Vercel · Render
+
+</td>
+<td width="50%" valign="top">
+
+### 🧪 Testing & APIs
+Pruebas, validación y seguridad de servicios
+
+<img src="https://skillicons.dev/icons?i=postman&theme=dark&perline=4" alt="Testing & APIs" />
+
+JUnit 5 · Mockito · MockMvc · Postman · REST APIs · JWT
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎨 Tools & Design
+Versionado, desarrollo y prototipado de interfaces
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,figma&theme=dark&perline=4" alt="Tools & Design" />
+
+Git · GitHub · VS Code · IntelliJ IDEA · Figma · UI/UX
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 IoT
+Prototipos conectados y monitoreo web
+
+<img src="https://skillicons.dev/icons?i=arduino&theme=dark&perline=4" alt="IoT" />
+
+Arduino UNO · ESP8266 · Web Serial · Home Assistant
+
+</td>
+</tr>
+</table>
 
 ---
 
