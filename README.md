@@ -6,7 +6,7 @@
 
 Desarrollo aplicaciones **web y móviles modernas**, integrando frontend, backend, bases de datos y diseño para convertir ideas en productos funcionales.
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://web-crud-lab02.onrender.com/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)]([https://web-crud-lab02.onrender.com/](https://luis-dionicio.duckdns.org/))
 [![GitHub](https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/luisdionicio-lgtm)
 [![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luisdb159@gmail.com)
 
